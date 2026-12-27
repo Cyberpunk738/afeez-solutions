@@ -30,3 +30,8 @@ Netlify publishes `dist/` from the main branch. The project-enquiry form uses Ne
 ## Attribution
 
 The portfolio separates published organisation websites, showcases and a design recreation. No client revenue, conversion, donation or traffic results are claimed. Underlying projects and imagery retain their respective ownership. The generated editorial hero image is not a photograph of Afeez or a claimed team.
+
+## Resources
+
+- [Website development case studies](https://solutions.afeezdev.tech/case-studies/)
+- [SEO-safe website redesign checklist](https://solutions.afeezdev.tech/website-redesign-seo-checklist/)
