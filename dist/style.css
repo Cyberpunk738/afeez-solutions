@@ -114,3 +114,37 @@
 .about-profile-links{display:flex;flex-wrap:wrap;gap:10px 18px;margin:5px 0 22px}
 .about-profile-links a{font-weight:600;font-size:13px;text-decoration:underline;text-underline-offset:4px;color:inherit}
 @media(max-width:730px){#about .about-grid{grid-template-columns:minmax(0,1fr);grid-template-areas:"heading" "portrait" "copy";gap:26px}#about .about-heading{padding:clamp(1.75rem,4vw,3.75rem)}#about .about-heading h2{max-width:13ch}#about .about-portrait{max-width:300px;justify-self:center;width:100%}.about-profile-links{gap:12px 16px}}
+
+
+/* Compact two-column portfolio on phones and small tablets. */
+@media(max-width:760px){
+  #work .work-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+  #work .project-card,#work .project-card.compact,#work .work-grid.filtered .project-card{grid-column:span 1;border-radius:14px;min-width:0}
+  #work .project-card:not([hidden]){display:flex;flex-direction:column}
+  #work .project-card .project-visual,#work .work-grid.filtered .compact .project-visual{height:auto;aspect-ratio:1.35;flex:none;padding:26px 9px 0}
+  #work .project-card .project-browser>img{width:100%;height:auto;max-height:none;object-fit:initial}
+  #work .project-card .browser-bar{padding:5px 5px;gap:3px;overflow:hidden}
+  #work .project-card .browser-bar span{margin-left:3px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;min-width:0}
+  #work .project-status{font-size:8px;top:6px;right:6px;padding:2px 5px;max-width:calc(100% - 12px);white-space:nowrap}
+  #work .project-info{flex:1;display:flex;flex-direction:column;min-width:0;padding:12px}
+  #work .card-top{gap:6px;align-items:flex-start}
+  #work .project-brand,#work .project-brand>div{min-width:0}
+  #work .project-brand{gap:5px}
+  #work .project-card h3{font-size:15px;line-height:1.35;letter-spacing:-.25px;overflow-wrap:anywhere}
+  #work .project-category{font-size:8px;line-height:1.4;letter-spacing:.3px;overflow-wrap:anywhere}
+  #work .project-out{width:30px;height:30px}
+  #work .project-card p{font-size:12px;line-height:1.5;margin:10px 0;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;overflow:hidden}
+  #work .card-bottom{display:flex;flex-direction:column;align-items:flex-start;gap:4px;margin-top:auto}
+  #work .project-tags{font-size:10px;line-height:1.4;overflow-wrap:anywhere}
+  #work .detail-button{margin:0;font-size:11px;min-height:34px;white-space:normal;text-align:left}
+}
+@media(max-width:500px){
+  #work .work-grid{gap:10px}
+  #work .project-card .project-info{padding:10px}
+  #work .project-card .project-visual{padding:25px 6px 0}
+  #work .project-brand .client-logo,#work .project-brand .brand-letter{display:none}
+  #work .project-card h3{font-size:13px}
+  #work .project-out{width:26px;height:26px}
+  #work .project-out .arrow{width:14px;height:14px}
+  #work .project-card p{font-size:11px}
+}
